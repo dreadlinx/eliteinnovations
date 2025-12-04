@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="View our portfolio of successful installations - DStv, TV mounting, CCTV, and solar projects across Gauteng.">
+    <title>Portfolio | Elite Innovation Group</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="preloader">
+        <div class="preloader-logo">
+            <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="60" r="50" stroke="#00d4ff" stroke-width="4" stroke-dasharray="314"
+                    stroke-dashoffset="0">
+                    <animate attributeName="stroke-dashoffset" from="314" to="0" dur="2s" repeatCount="indefinite" />
+                </circle>
+                <text x="60" y="70" font-size="24" font-weight="bold" fill="#00d4ff" text-anchor="middle">EI</text>
+            </svg>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Elite Innovation</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="dstv-installation.html" class="nav-link">DStv</a></li>
+                    <li><a href="tv-mounting.html" class="nav-link">TV Mounting</a></li>
+                    <li><a href="cctv-installation.html" class="nav-link">CCTV</a></li>
+                    <li><a href="solar-solutions.html" class="nav-link">Solar</a></li>
+                    <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="flex" style="gap: 1rem; align-items: center;">
+                <button class="theme-toggle" aria-label="Toggle dark mode"></button>
+                <button class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" style="min-height: 60vh;">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1920&q=80" alt="Our Work"
+            class="hero-bg" data-parallax="0.3">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Our Portfolio</h1>
+            <p class="hero-subtitle">500+ Successful Installations Across Gauteng</p>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="section-sm">
+        <div class="container">
+            <div class="flex-center" style="gap: var(--space-2); flex-wrap: wrap;">
+                <button class="btn btn-primary active" data-filter="all">All Projects</button>
+                <button class="btn btn-outline" data-filter="dstv">DStv</button>
+                <button class="btn btn-outline" data-filter="tv">TV Mounting</button>
+                <button class="btn btn-outline" data-filter="cctv">CCTV</button>
+                <button class="btn btn-outline" data-filter="solar">Solar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="masonry-grid grid grid-3" data-stagger>
+                <!-- DStv Projects -->
+                <div class="masonry-item card reveal" data-category="dstv">
+                    <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=600&q=80"
+                        alt="DStv Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">Explora Ultra Installation</h4>
+                    <p class="card-text">Waterfall Estate - Multi-room DStv setup with perfect signal optimization.</p>
+                </div>
+
+                <div class="masonry-item card reveal" data-category="dstv">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"
+                        alt="DStv Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">Communal DStv System</h4>
+                    <p class="card-text">Lynnwood Glen - Complex-wide satellite distribution system.</p>
+                </div>
+
+                <!-- TV Mounting Projects -->
+                <div class="masonry-item card reveal" data-category="tv">
+                    <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?w=600&q=80" alt="TV Mounting"
+                        class="card-image" data-lightbox>
+                    <h4 class="card-title">65" Full-Motion Mount</h4>
+                    <p class="card-text">Garsfontein - Premium TV mounting with hidden cable management.</p>
+                </div>
+
+                <div class="masonry-item card reveal" data-category="tv">
+                    <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=600&q=80" alt="TV Mounting"
+                        class="card-image" data-lightbox>
+                    <h4 class="card-title">Home Theater Setup</h4>
+                    <p class="card-text">Silverlakes - Complete home theater with surround sound integration.</p>
+                </div>
+
+                <!-- CCTV Projects -->
+                <div class="masonry-item card reveal" data-category="cctv">
+                    <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=600&q=80"
+                        alt="CCTV Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">8-Camera Security System</h4>
+                    <p class="card-text">Faerie Glen - Residential CCTV with night vision and remote viewing.</p>
+                </div>
+
+                <div class="masonry-item card reveal" data-category="cctv">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80"
+                        alt="CCTV Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">Commercial CCTV</h4>
+                    <p class="card-text">Centurion - 16-camera system for business premises.</p>
+                </div>
+
+                <!-- Solar Projects -->
+                <div class="masonry-item card reveal" data-category="solar">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=80"
+                        alt="Solar Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">5kW Solar System</h4>
+                    <p class="card-text">Brooklyn - Complete solar solution with battery backup.</p>
+                </div>
+
+                <div class="masonry-item card reveal" data-category="solar">
+                    <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=80"
+                        alt="Solar Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">Hybrid Solar System</h4>
+                    <p class="card-text">Randburg - Grid-tied solar with load shedding backup.</p>
+                </div>
+
+                <!-- Mixed Projects -->
+                <div class="masonry-item card reveal" data-category="dstv">
+                    <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600&q=80"
+                        alt="DStv Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">Estate DStv Installation</h4>
+                    <p class="card-text">The Ridge Estate - Premium decoder installation with WiFi setup.</p>
+                </div>
+
+                <div class="masonry-item card reveal" data-category="tv">
+                    <img src="https://images.unsplash.com/photo-1461151304267-38535e780c79?w=600&q=80" alt="TV Mounting"
+                        class="card-image" data-lightbox>
+                    <h4 class="card-title">Bedroom TV Mount</h4>
+                    <p class="card-text">Menlyn - Tilt bracket installation for optimal viewing angle.</p>
+                </div>
+
+                <div class="masonry-item card reveal" data-category="cctv">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80"
+                        alt="CCTV Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">Perimeter Security</h4>
+                    <p class="card-text">Waterkloof - Complete perimeter monitoring system.</p>
+                </div>
+
+                <div class="masonry-item card reveal" data-category="solar">
+                    <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=600&q=80"
+                        alt="Solar Installation" class="card-image" data-lightbox>
+                    <h4 class="card-title">10kW Solar Array</h4>
+                    <p class="card-text">Fourways - Large-scale residential solar installation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center mb-6">
+                <h2 class="reveal">Trusted by Leading Estates & Businesses</h2>
+            </div>
+
+            <div class="grid grid-4" data-stagger>
+                <div class="text-center reveal">
+                    <p style="font-size: var(--font-2xl); font-weight: 700; color: var(--primary);">Waterfall Estate</p>
+                </div>
+                <div class="text-center reveal">
+                    <p style="font-size: var(--font-2xl); font-weight: 700; color: var(--primary);">Silverlakes</p>
+                </div>
+                <div class="text-center reveal">
+                    <p style="font-size: var(--font-2xl); font-weight: 700; color: var(--primary);">The Ridge</p>
+                </div>
+                <div class="text-center reveal">
+                    <p style="font-size: var(--font-2xl); font-weight: 700; color: var(--primary);">Lynnwood Glen</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section reveal"
+        style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; font-size: var(--font-4xl); margin-bottom: var(--space-3);">Ready to Join Our
+                Success Stories?</h2>
+            <p style="color: white; font-size: var(--font-xl); margin-bottom: var(--space-5); opacity: 0.9;">Let us
+                transform your property with professional installation services</p>
+            <div class="flex-center" style="gap: var(--space-3); flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-secondary btn-lg">Get Free Quote</a>
+                <a href="tel:0827487019" class="btn btn-outline btn-lg" style="border-color: white; color: white;">Call
+                    082 748 7019</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">Elite Innovation Group</h3>
+                    <p style="color: var(--gray-400);">Professional installation services for DStv, TV mounting, CCTV,
+                        and solar solutions across Gauteng.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="dstv-installation.html">DStv Installation</a></li>
+                        <li><a href="tv-mounting.html">TV Mounting</a></li>
+                        <li><a href="services.html#cctv">CCTV Systems</a></li>
+                        <li><a href="services.html#solar">Solar Solutions</a></li>
+                        <li><a href="services.html#electrical">Electrical Work</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Info</h4>
+                    <ul class="footer-links">
+                        <li>📞 <a href="tel:0827487019">082 748 7019</a></li>
+                        <li>📧 <a href="mailto:info@eliteinnovation.co.za">info@eliteinnovation.co.za</a></li>
+                        <li>📍 Gauteng, South Africa</li>
+                        <li>🕒 Mon-Sat: 8AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elite Innovation Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+
+</html>

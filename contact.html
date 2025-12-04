@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Elite Innovation Group for professional installation services. Call 082 748 7019 or fill out our contact form for a free quote.">
+    <title>Contact Us | Elite Innovation Group</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="preloader">
+        <div class="preloader-logo">
+            <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="60" r="50" stroke="#00d4ff" stroke-width="4" stroke-dasharray="314"
+                    stroke-dashoffset="0">
+                    <animate attributeName="stroke-dashoffset" from="314" to="0" dur="2s" repeatCount="indefinite" />
+                </circle>
+                <text x="60" y="70" font-size="24" font-weight="bold" fill="#00d4ff" text-anchor="middle">EI</text>
+            </svg>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Elite Innovation</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="dstv-installation.html" class="nav-link">DStv</a></li>
+                    <li><a href="tv-mounting.html" class="nav-link">TV Mounting</a></li>
+                    <li><a href="cctv-installation.html" class="nav-link">CCTV</a></li>
+                    <li><a href="solar-solutions.html" class="nav-link">Solar</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="flex" style="gap: 1rem; align-items: center;">
+                <button class="theme-toggle" aria-label="Toggle dark mode"></button>
+                <button class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" style="min-height: 50vh;">
+        <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1920&q=80" alt="Contact Us"
+            class="hero-bg" data-parallax="0.3">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Get In Touch</h1>
+            <p class="hero-subtitle">Let's discuss your installation needs</p>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-3" data-stagger>
+                <div class="card reveal text-center">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&q=80" alt="Phone"
+                        style="width: 80px; height: 80px; border-radius: 50%; margin: 0 auto var(--space-3); object-fit: cover;">
+                    <h3 class="card-title">Call Us</h3>
+                    <p class="card-text">Mon-Sat: 8:00 AM - 6:00 PM</p>
+                    <a href="tel:0827487019"
+                        style="color: var(--primary); font-size: var(--font-xl); font-weight: 600;">082 748 7019</a>
+                </div>
+
+                <div class="card reveal text-center">
+                    <img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=400&q=80" alt="Email"
+                        style="width: 80px; height: 80px; border-radius: 50%; margin: 0 auto var(--space-3); object-fit: cover;">
+                    <h3 class="card-title">Email Us</h3>
+                    <p class="card-text">Get a response within 24 hours</p>
+                    <a href="mailto:info@eliteinnovation.co.za"
+                        style="color: var(--primary); font-size: var(--font-lg); font-weight: 600;">info@eliteinnovation.co.za</a>
+                </div>
+
+                <div class="card reveal text-center">
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=400&q=80" alt="Location"
+                        style="width: 80px; height: 80px; border-radius: 50%; margin: 0 auto var(--space-3); object-fit: cover;">
+                    <h3 class="card-title">Service Area</h3>
+                    <p class="card-text">We serve all of Gauteng</p>
+                    <p style="color: var(--primary); font-size: var(--font-lg); font-weight: 600;">Pretoria |
+                        Johannesburg | Centurion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="grid grid-2" style="gap: var(--space-8); align-items: start;">
+                <!-- Contact Form -->
+                <div class="reveal">
+                    <h2>Send Us a Message</h2>
+                    <p style="margin-bottom: var(--space-5);">Fill out the form below and we'll get back to you as soon
+                        as possible.</p>
+
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" id="name" class="form-input" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" class="form-input" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-input" required placeholder="082 123 4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service" class="form-label">Service Interested In</label>
+                            <select id="service" class="form-select">
+                                <option value="">Select a service</option>
+                                <option value="dstv">DStv Installation</option>
+                                <option value="tv">TV Mounting</option>
+                                <option value="cctv">CCTV Systems</option>
+                                <option value="solar">Solar Solutions</option>
+                                <option value="electrical">Electrical Work</option>
+                                <option value="smart-home">Smart Home</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" class="form-textarea" required
+                                placeholder="Tell us about your project..."></textarea>
+                        </div>
+
+                        <!-- Honeypot for spam prevention -->
+                        <input type="text" name="website" style="display: none;">
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Google Map -->
+                <div class="reveal">
+                    <h2>Our Service Area</h2>
+                    <p style="margin-bottom: var(--space-3);">We provide professional installation services throughout
+                        Gauteng.</p>
+
+                    <div
+                        style="border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-lg); margin-bottom: var(--space-4);">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d230445.34122430107!2d28.03493!3d-25.746111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9560398e1b3f9b%3A0x3d2c0d9e5b7e4e0!2sPretoria%2C%20South%20Africa!5e0!3m2!1sen!2s!4v1234567890"
+                            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+
+                    <div class="card">
+                        <h4>Business Hours</h4>
+                        <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                            <li
+                                style="display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--border-color);">
+                                <span>Monday - Friday</span>
+                                <strong>8:00 AM - 6:00 PM</strong>
+                            </li>
+                            <li
+                                style="display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--border-color);">
+                                <span>Saturday</span>
+                                <strong>8:00 AM - 4:00 PM</strong>
+                            </li>
+                            <li style="display: flex; justify-content: space-between; padding: var(--space-2) 0;">
+                                <span>Sunday</span>
+                                <strong>By Appointment</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-6">
+                <h2 class="reveal">Frequently Asked Questions</h2>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="accordion-item reveal">
+                    <div class="accordion-header"
+                        style="background: var(--bg-secondary); padding: var(--space-3); border-radius: var(--radius); cursor: pointer; font-weight: 600; margin-bottom: var(--space-2);">
+                        Do you offer free quotes?
+                    </div>
+                    <div class="accordion-content"
+                        style="padding: 0 var(--space-3); max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                        <p>Yes! We provide free, no-obligation quotes for all our services. Contact us via phone, email,
+                            or the form above.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header"
+                        style="background: var(--bg-secondary); padding: var(--space-3); border-radius: var(--radius); cursor: pointer; font-weight: 600; margin-bottom: var(--space-2);">
+                        What areas do you service?
+                    </div>
+                    <div class="accordion-content"
+                        style="padding: 0 var(--space-3); max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                        <p>We service all areas across Gauteng including Pretoria, Johannesburg, Centurion, Midrand,
+                            Sandton, Randburg, and surrounding areas.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header"
+                        style="background: var(--bg-secondary); padding: var(--space-3); border-radius: var(--radius); cursor: pointer; font-weight: 600; margin-bottom: var(--space-2);">
+                        How quickly can you respond?
+                    </div>
+                    <div class="accordion-content"
+                        style="padding: 0 var(--space-3); max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                        <p>We typically respond to inquiries within 2-4 hours during business hours. Same-day
+                            installation is available for urgent requests.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header"
+                        style="background: var(--bg-secondary); padding: var(--space-3); border-radius: var(--radius); cursor: pointer; font-weight: 600; margin-bottom: var(--space-2);">
+                        What payment methods do you accept?
+                    </div>
+                    <div class="accordion-content"
+                        style="padding: 0 var(--space-3); max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                        <p>We accept cash, EFT, credit/debit cards, and SnapScan. Payment is due upon completion of
+                            work.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section reveal"
+        style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; font-size: var(--font-4xl); margin-bottom: var(--space-3);">Ready to Get Started?
+            </h2>
+            <p style="color: white; font-size: var(--font-xl); margin-bottom: var(--space-5); opacity: 0.9;">Call us now
+                for immediate assistance or to schedule your free consultation</p>
+            <div class="flex-center" style="gap: var(--space-3); flex-wrap: wrap;">
+                <a href="tel:0827487019" class="btn btn-secondary btn-lg">Call 082 748 7019</a>
+                <a href="https://wa.me/27827487019" target="_blank" class="btn btn-outline btn-lg"
+                    style="border-color: white; color: white;">WhatsApp Us</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">Elite Innovation Group</h3>
+                    <p style="color: var(--gray-400);">Professional installation services for DStv, TV mounting, CCTV,
+                        and solar solutions across Gauteng.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="dstv-installation.html">DStv Installation</a></li>
+                        <li><a href="tv-mounting.html">TV Mounting</a></li>
+                        <li><a href="services.html#cctv">CCTV Systems</a></li>
+                        <li><a href="services.html#solar">Solar Solutions</a></li>
+                        <li><a href="services.html#electrical">Electrical Work</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Info</h4>
+                    <ul class="footer-links">
+                        <li>📞 <a href="tel:0827487019">082 748 7019</a></li>
+                        <li>📧 <a href="mailto:info@eliteinnovation.co.za">info@eliteinnovation.co.za</a></li>
+                        <li>📍 Gauteng, South Africa</li>
+                        <li>🕒 Mon-Sat: 8AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elite Innovation Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+
+</html>
